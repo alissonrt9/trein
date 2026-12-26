@@ -1,0 +1,6 @@
+{
+  "name": "Meu Treino",
+  "description": "App offline de treino, aquecimento guiado e contador de pausa 2:30 para academia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
